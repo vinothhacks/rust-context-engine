@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="500" viewBox="0 0 1600 500" role="img" aria-labelledby="title desc">
+  <title id="title">rust-context-engine banner</title>
+  <desc id="desc">Keep command output compact. Retrieve the bytes behind it.</desc>
+  <defs>
+    <linearGradient id="base" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#101426"/><stop offset="1" stop-color="#221d3d"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#6550a3" stop-opacity=".68"/><stop offset="1" stop-color="#6550a3" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.45" fill="#a8aafa" opacity=".25"/>
+    </pattern>
+    <clipPath id="frame"><rect width="1600" height="500" rx="0"/></clipPath>
+    <marker id="lav" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0l10 5-10 5z" fill="#b1b7ff"/></marker><marker id="mint" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0l10 5-10 5z" fill="#8deac4"/></marker><marker id="coral" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0l10 5-10 5z" fill="#ffb38a"/></marker>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect x="0" y="0" width="1600" height="500" rx="0" fill="url(#base)" stroke="#44496d" stroke-width="2"/>
+    <ellipse cx="1232.0" cy="240.0" rx="736.0" ry="375.0" fill="url(#glow)"/>
+    <path d="M65 456H1535" fill="none" stroke="#565c82" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M65 456H198" fill="none" stroke="#ffb38a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="74" y="79" width="63" height="63" rx="16" fill="#1a1e36" stroke="#616996" stroke-width="2"/>
+    <g transform="translate(77 92) scale(.142)">
+    <path d="M36 67h83M36 100h111M36 133h68M36 166h101" fill="none" stroke="#b1b7ff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M160 47h111l-38 67v40l-36 18v-58z" fill="#332940" stroke="#ffb38a" stroke-width="6"/>
+    <path d="M251 125h48" fill="none" stroke="#8deac4" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="297" y="94" width="71" height="63" rx="13" fill="#1c3936" stroke="#8deac4" stroke-width="5"/>
+    <path d="M313 114h38m-38 20h24" fill="none" stroke="#8deac4" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M333 159v38H82" fill="none" stroke="#b1b7ff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 10"/>
+    <rect x="43" y="184" width="81" height="25" rx="6" fill="#29264b" stroke="#b1b7ff" stroke-width="4"/>
+    <path d="M63 186v20m20-20v20m20-20v20" fill="none" stroke="#b1b7ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <text x="157" y="120" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="29" font-weight="750" fill="#b1b7ff" text-anchor="start">THIRAN AI ACADEMY</text>
+    <text x="74" y="266" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="86" font-weight="600" fill="#f5f5fa" text-anchor="start" data-max-width="900">rust-context-engine</text>
+    <text x="77" y="338" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="43" font-weight="500" fill="#c8d0e8" text-anchor="start" data-max-width="910">Keep command output compact.</text>
+    <text x="77" y="389" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="43" font-weight="500" fill="#c8d0e8" text-anchor="start" data-max-width="910">Retrieve the bytes behind it.</text>
+    <g transform="translate(1005 69) scale(1.19)">
+    <rect x="0" y="0" width="440" height="325" rx="28" fill="#171930" stroke="#595d8a" stroke-width="2"/>
+    <rect x="1" y="1" width="438" height="323" rx="28" fill="url(#dots)" stroke="none" stroke-width="2"/>
+    <path d="M26 49H414M26 275H414" fill="none" stroke="#454b70" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="31" cy="25" r="5" fill="#ffb38a" stroke="#ffb38a" stroke-width="0"/>
+    <circle cx="51" cy="25" r="5" fill="#b1b7ff" stroke="#b1b7ff" stroke-width="0"/>
+    <circle cx="71" cy="25" r="5" fill="#8deac4" stroke="#8deac4" stroke-width="0"/>
+    <g transform="translate(20 50) scale(1 .86)">
+    <path d="M36 67h83M36 100h111M36 133h68M36 166h101" fill="none" stroke="#b1b7ff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M160 47h111l-38 67v40l-36 18v-58z" fill="#332940" stroke="#ffb38a" stroke-width="6"/>
+    <path d="M251 125h48" fill="none" stroke="#8deac4" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="297" y="94" width="71" height="63" rx="13" fill="#1c3936" stroke="#8deac4" stroke-width="5"/>
+    <path d="M313 114h38m-38 20h24" fill="none" stroke="#8deac4" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M333 159v38H82" fill="none" stroke="#b1b7ff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 10"/>
+    <rect x="43" y="184" width="81" height="25" rx="6" fill="#29264b" stroke="#b1b7ff" stroke-width="4"/>
+    <path d="M63 186v20m20-20v20m20-20v20" fill="none" stroke="#b1b7ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <text x="76" y="305" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="20" font-weight="650" fill="#b1b7ff" text-anchor="middle" data-max-width="135">Streams</text>
+    <text x="220" y="305" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="20" font-weight="650" fill="#ffb38a" text-anchor="middle" data-max-width="135">Compact view</text>
+    <text x="364" y="305" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="20" font-weight="650" fill="#8deac4" text-anchor="middle" data-max-width="135">Byte range</text>
+    </g>
+  </g>
+</svg>

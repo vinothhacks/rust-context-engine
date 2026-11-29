@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" role="img" aria-labelledby="title desc">
+  <title id="title">rust-context-engine · Compact view with a byte trail</title>
+  <desc id="desc">context-capture bounds stdout and stderr. SecretGuard controls retention. Deterministic reducers produce a compact view, while a scoped artifact ID traces back to bytes retained in the zstd store.</desc>
+  <defs>
+    <linearGradient id="base" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#101426"/><stop offset="1" stop-color="#221d3d"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#6550a3" stop-opacity=".68"/><stop offset="1" stop-color="#6550a3" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.45" fill="#a8aafa" opacity=".25"/>
+    </pattern>
+    <clipPath id="frame"><rect width="1600" height="1000" rx="28"/></clipPath>
+    <marker id="lav" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0l10 5-10 5z" fill="#b1b7ff"/></marker><marker id="mint" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0l10 5-10 5z" fill="#8deac4"/></marker><marker id="coral" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0l10 5-10 5z" fill="#ffb38a"/></marker>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect x="0" y="0" width="1600" height="1000" rx="28" fill="url(#base)" stroke="#44496d" stroke-width="2"/>
+    <ellipse cx="1232.0" cy="480.0" rx="736.0" ry="750.0" fill="url(#glow)"/>
+    <rect x="32" y="176" width="1536" height="770" rx="20" fill="url(#dots)" stroke="none" stroke-width="2"/>
+    <text x="68" y="70" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="35" font-weight="700" fill="#b1b7ff" text-anchor="start">rust-context-engine</text>
+    <text x="68" y="141" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="60" font-weight="600" fill="#f5f5fa" text-anchor="start" data-max-width="1450">Compact view with a byte trail</text>
+    <rect x="66" y="464" width="378" height="158" rx="21" fill="#151a30" stroke="#515a7f" stroke-width="2"/>
+    <text x="88" y="507" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="31" font-weight="670" fill="#b1b7ff" text-anchor="start">Byte range in store</text>
+    <rect x="89" y="529" width="24" height="45" rx="4" fill="#292e4d" stroke="none" stroke-width="2"/>
+    <rect x="117" y="529" width="24" height="45" rx="4" fill="#292e4d" stroke="none" stroke-width="2"/>
+    <rect x="145" y="529" width="24" height="45" rx="4" fill="#292e4d" stroke="none" stroke-width="2"/>
+    <rect x="173" y="529" width="24" height="45" rx="4" fill="#8deac4" stroke="none" stroke-width="2"/>
+    <rect x="201" y="529" width="24" height="45" rx="4" fill="#8deac4" stroke="none" stroke-width="2"/>
+    <rect x="229" y="529" width="24" height="45" rx="4" fill="#8deac4" stroke="none" stroke-width="2"/>
+    <rect x="257" y="529" width="24" height="45" rx="4" fill="#8deac4" stroke="none" stroke-width="2"/>
+    <rect x="285" y="529" width="24" height="45" rx="4" fill="#8deac4" stroke="none" stroke-width="2"/>
+    <rect x="313" y="529" width="24" height="45" rx="4" fill="#292e4d" stroke="none" stroke-width="2"/>
+    <rect x="341" y="529" width="24" height="45" rx="4" fill="#292e4d" stroke="none" stroke-width="2"/>
+    <rect x="369" y="529" width="24" height="45" rx="4" fill="#292e4d" stroke="none" stroke-width="2"/>
+    <rect x="397" y="529" width="24" height="45" rx="4" fill="#292e4d" stroke="none" stroke-width="2"/>
+    <path d="M174 588h137" fill="none" stroke="#8deac4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="66" y="206" width="378" height="158" rx="21" fill="#1b2038" stroke="#5b6389" stroke-width="2"/>
+    <path d="M89 209h64" fill="none" stroke="#b1b7ff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="88" y="262" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="34" font-weight="720" fill="#f5f5fa" text-anchor="start" data-max-width="334">stdout + stderr</text>
+    <text x="88" y="307" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="32" font-weight="560" fill="#b1b7ff" text-anchor="start" data-max-width="334">context-capture</text>
+    <text x="88" y="344" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="32" font-weight="560" fill="#c8d0e8" text-anchor="start" data-max-width="334">Bounded streams</text>
+    <rect x="611" y="206" width="378" height="158" rx="21" fill="#1b2038" stroke="#5b6389" stroke-width="2"/>
+    <path d="M634 209h64" fill="none" stroke="#ffb38a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="633" y="262" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="43" font-weight="720" fill="#f5f5fa" text-anchor="start" data-max-width="334">SecretGuard</text>
+    <text x="633" y="307" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="32" font-weight="560" fill="#ffb38a" text-anchor="start" data-max-width="334">context-core</text>
+    <text x="633" y="344" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="32" font-weight="560" fill="#c8d0e8" text-anchor="start" data-max-width="334">Redaction policy</text>
+    <rect x="1156" y="206" width="378" height="158" rx="21" fill="#1b2038" stroke="#5b6389" stroke-width="2"/>
+    <path d="M1179 209h64" fill="none" stroke="#8deac4" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="1178" y="262" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="43" font-weight="720" fill="#f5f5fa" text-anchor="start" data-max-width="334">Reducers</text>
+    <text x="1178" y="307" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="32" font-weight="560" fill="#8deac4" text-anchor="start" data-max-width="334">context-reducers</text>
+    <text x="1178" y="344" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="32" font-weight="560" fill="#c8d0e8" text-anchor="start" data-max-width="334">Deterministic view</text>
+    <rect x="611" y="464" width="378" height="158" rx="21" fill="#1b2038" stroke="#5b6389" stroke-width="2"/>
+    <path d="M634 467h64" fill="none" stroke="#b1b7ff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="633" y="520" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="43" font-weight="720" fill="#f5f5fa" text-anchor="start" data-max-width="334">zstd artifact</text>
+    <text x="633" y="565" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="32" font-weight="560" fill="#b1b7ff" text-anchor="start" data-max-width="334">context-store</text>
+    <text x="633" y="602" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="32" font-weight="560" fill="#c8d0e8" text-anchor="start" data-max-width="334">Workspace scoped</text>
+    <rect x="1156" y="464" width="378" height="158" rx="21" fill="#1b2038" stroke="#5b6389" stroke-width="2"/>
+    <path d="M1179 467h64" fill="none" stroke="#8deac4" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="1178" y="520" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="43" font-weight="720" fill="#f5f5fa" text-anchor="start" data-max-width="334">Compact view</text>
+    <text x="1178" y="565" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="32" font-weight="560" fill="#8deac4" text-anchor="start" data-max-width="334">ArtifactEnvelope</text>
+    <text x="1178" y="602" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="32" font-weight="560" fill="#c8d0e8" text-anchor="start" data-max-width="334">Summaries + refs</text>
+    <rect x="611" y="722" width="378" height="158" rx="21" fill="#1b2038" stroke="#5b6389" stroke-width="2"/>
+    <path d="M634 725h64" fill="none" stroke="#8deac4" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="633" y="778" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="43" font-weight="720" fill="#f5f5fa" text-anchor="start" data-max-width="334">Retained range</text>
+    <text x="633" y="823" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="32" font-weight="560" fill="#8deac4" text-anchor="start" data-max-width="334">context_get / get</text>
+    <text x="633" y="860" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="32" font-weight="560" fill="#c8d0e8" text-anchor="start" data-max-width="334">Scope checked</text>
+    <rect x="1156" y="722" width="378" height="158" rx="21" fill="#1b2038" stroke="#5b6389" stroke-width="2"/>
+    <path d="M1179 725h64" fill="none" stroke="#b1b7ff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="1178" y="778" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="43" font-weight="720" fill="#f5f5fa" text-anchor="start" data-max-width="334">Search index</text>
+    <text x="1178" y="823" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="32" font-weight="560" fill="#b1b7ff" text-anchor="start" data-max-width="334">context-search</text>
+    <text x="1178" y="860" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="32" font-weight="560" fill="#c8d0e8" text-anchor="start" data-max-width="334">Sanitized FTS5</text>
+    <path d="M451 297H603" fill="none" stroke="#ffb38a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#coral)"/>
+    <text x="527.0" y="279" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="33" font-weight="660" fill="#ffb38a" text-anchor="middle" data-max-width="164">filters</text>
+    <path d="M996 297H1148" fill="none" stroke="#8deac4" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#mint)"/>
+    <text x="1072.0" y="279" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="33" font-weight="660" fill="#8deac4" text-anchor="middle" data-max-width="164">reduces</text>
+    <path d="M651 370V456" fill="none" stroke="#b1b7ff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#lav)"/>
+    <text x="675" y="422.0" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="33" font-weight="660" fill="#b1b7ff" text-anchor="start" data-max-width="450">retain eligible bytes</text>
+    <path d="M1231 370V456" fill="none" stroke="#8deac4" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#mint)"/>
+    <text x="1255" y="422.0" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="33" font-weight="660" fill="#8deac4" text-anchor="start" data-max-width="320">return view</text>
+    <path d="M651 628V714" fill="none" stroke="#8deac4" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#mint)"/>
+    <text x="675" y="680.0" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="33" font-weight="660" fill="#8deac4" text-anchor="start" data-max-width="450">retrieve by scope + ID</text>
+    <path d="M1231 628V714" fill="none" stroke="#b1b7ff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#lav)"/>
+    <text x="1255" y="680.0" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="33" font-weight="660" fill="#b1b7ff" text-anchor="start" data-max-width="320">index clean text</text>
+    <path d="M1149 555H997" fill="none" stroke="#b1b7ff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 9" marker-end="url(#lav)"/>
+    <text x="1073.0" y="537" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="33" font-weight="660" fill="#b1b7ff" text-anchor="middle" data-max-width="164">trace ID</text>
+    <path d="M68 925h36" fill="none" stroke="#8deac4" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="125" y="936" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="37" font-weight="650" fill="#c8d0e8" text-anchor="start" data-max-width="1387">Exact recovery depends on what the scoped artifact retained.</text>
+  </g>
+</svg>
