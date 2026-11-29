@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">rust-context-engine logo</title>
+  <desc id="desc">Streams · Compact view · Byte range</desc>
+  <defs>
+    <linearGradient id="base" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#101426"/><stop offset="1" stop-color="#221d3d"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#6550a3" stop-opacity=".68"/><stop offset="1" stop-color="#6550a3" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.45" fill="#a8aafa" opacity=".25"/>
+    </pattern>
+    <clipPath id="frame"><rect width="512" height="512" rx="115"/></clipPath>
+    <marker id="lav" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0l10 5-10 5z" fill="#b1b7ff"/></marker><marker id="mint" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0l10 5-10 5z" fill="#8deac4"/></marker><marker id="coral" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0l10 5-10 5z" fill="#ffb38a"/></marker>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect x="0" y="0" width="512" height="512" rx="115" fill="url(#base)" stroke="#44496d" stroke-width="2"/>
+    <ellipse cx="394.2" cy="245.8" rx="235.5" ry="384.0" fill="url(#glow)"/>
+    <rect x="13" y="13" width="486" height="486" rx="113" fill="url(#dots)" stroke="#555c8a" stroke-width="3"/>
+    <g transform="translate(12 104) scale(1.22)">
+    <path d="M36 67h83M36 100h111M36 133h68M36 166h101" fill="none" stroke="#b1b7ff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M160 47h111l-38 67v40l-36 18v-58z" fill="#332940" stroke="#ffb38a" stroke-width="6"/>
+    <path d="M251 125h48" fill="none" stroke="#8deac4" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="297" y="94" width="71" height="63" rx="13" fill="#1c3936" stroke="#8deac4" stroke-width="5"/>
+    <path d="M313 114h38m-38 20h24" fill="none" stroke="#8deac4" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M333 159v38H82" fill="none" stroke="#b1b7ff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 10"/>
+    <rect x="43" y="184" width="81" height="25" rx="6" fill="#29264b" stroke="#b1b7ff" stroke-width="4"/>
+    <path d="M63 186v20m20-20v20m20-20v20" fill="none" stroke="#b1b7ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g>
+</svg>
